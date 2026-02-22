@@ -1,0 +1,206 @@
+/* 1. Xóa dấu chấm tròn và căn lề mặc định */
+.menu-bar ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background-color: #111;
+    overflow: hidden;
+}
+
+/* 2. Cho các mục menu nằm trên một hàng */
+.menu-bar li {
+    float: left;
+}
+
+/* 3. Định dạng chữ cho các thẻ link <a> */
+.menu-bar li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 20px;
+    text-decoration: none; /* Xóa gạch chân của link */
+    font-family: Arial, sans-serif;
+}
+/* 4. Hiệu ứng khi di chuột vào (Hover) */
+.menu-bar li:nth-child(1) a:hover {
+    background-color: #000;
+    color: #ddd;
+}
+.menu-bar li:nth-child(2) a:hover{
+    background-color: #111;
+    color:rgb(68, 217, 23);
+}
+.menu-bar li:nth-child(3) a:hover {
+    background-color: #111;
+    color: rgb(184, 23, 23);
+}
+.menu-bar li:nth-child(4) a:hover {
+    background-color: #111;
+    color: rgb(218, 204, 12);
+}
+.menu-bar li:nth-child(5) a:hover {
+    background-color: #111;
+    color: rgb(98, 4, 117);
+}
+.menu-bar li:nth-child(6) a:hover {
+    background-color: #111;
+    color: rgb(117, 116, 121);
+}
+.menu-bar li:nth-child(7) a:hover {
+    background-color: #111;
+    color: rgb(8, 86, 155);
+}
+.menu-bar {
+    position: sticky;
+    top: 0;
+    z-index: 10000;
+}
+.menu-bar ul {
+    justify-content: space-around;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    list-style-type: none;
+    background-color: black;
+}
+/* Khung chứa */
+.gallery-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 50px; /* Đẩy cụm ảnh xuống dưới Menu một chút */
+}
+
+/* Định dạng chung cho tất cả ảnh trong khung này */
+.gallery-container img {
+    width: 100px; 
+    height: 90px; 
+    object-fit: cover; 
+    cursor: pointer;
+    border-radius: 8px; /* Bo góc nhẹ cho ảnh Rider nhìn hiện đại hơn */
+    transition: 0.3s;   /* Hiệu ứng mượt khi di chuột */
+}
+
+/* Hiệu ứng khi di chuột vào ảnh */
+.gallery-container img:hover {
+    transform: scale(1.1); /* Phóng to nhẹ ảnh khi chỉ tay vào */
+    box-shadow: 0 0 10px rgba(0,0,0,0.5); /* Đổ bóng cho ảnh nổi lên */
+}
+/* Căn giữa cả cụm gallery */
+.gallery-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.login {
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login ul {
+    list-style-type: none;
+    background-color: #111;
+    overflow: hidden;
+}
+.login {
+    background-color: rgba(255, 255, 255, 0.9); /* Trắng mờ */
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+    width: 350px;
+    text-align: center;
+    /* Thêm viền 2 màu đặc trưng của W */
+    border-left: 8px solid #2ecc71;  /* Cyclone */
+    border-right: 8px solid #9b59b6; /* Joker */
+}
+
+
+/* 2. Căn giữa toàn bộ khung đăng nhập */
+.login-container {
+    display: flex;
+    justify-content: center; /* Căn giữa ngang */
+    align-items: center;     /* Căn giữa dọc */
+    height: 100vh;           /* Chiếm hết chiều cao màn hình */
+}
+
+/* 3. Thiết kế hộp đăng nhập */
+.login-box {
+    background-color: rgba(255, 255, 255, 0.9); /* Trắng mờ */
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+    width: 350px;
+    text-align: center;
+    /* Thêm viền 2 màu đặc trưng của W */
+    border-left: 8px solid #2ecc71;  /* Cyclone */
+    border-right: 8px solid #9b59b6; /* Joker */
+}
+
+.login-box h2 {
+    margin-bottom: 30px;
+    color: #333;
+    letter-spacing: 2px;
+}
+
+/* 4. Định dạng ô nhập liệu */
+.input-group {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box; /* Quan trọng để input không bị tràn ra ngoài */
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    outline: none;
+}
+
+/* 5. Nút bấm */
+.btn-login {
+    width: 100%;
+    padding: 12px;
+    background: #333;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-login:hover {
+    background: #000;
+    box-shadow: 0 0 10px #2ecc71;
+}
+
+.options {
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.options a {
+    font-size: 13px;
+    color: #555;
+    text-decoration: none;
+}
+
+.options a:hover {
+    text-decoration: underline;
+}
